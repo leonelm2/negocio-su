@@ -1,0 +1,8 @@
+{
+  "name": "negocio-su",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "npm run dev --workspace backend"
+  }
+}
